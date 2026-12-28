@@ -7,43 +7,38 @@ on:
   schedule:
     - cron: "20 4 * * *"
 
+permissions:
+  contents: write
+
+concurrency: fetch
+
 jobs:
   run:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
     steps:
-      - uses: actions/checkout@v3
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
         with:
-          fetch-depth: 0
-      - name: Set up branch
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email 'github-actions[bot]@users.noreply.github.com'
-      - uses: actions/setup-node@v3
-        with:
-          node-version: 18
-          cache: npm
-      - run: npm install
+          node-version: 24
       - name: Fetch
-        id: fetch
-        if: env.SPOTIFY_CLIENT_ID && env.SPOTIFY_CLIENT_SECRET && env.SPOTIFY_REFRESH_TOKEN
         run: npm start
         env:
           SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
           SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
           SPOTIFY_REFRESH_TOKEN: ${{ secrets.SPOTIFY_REFRESH_TOKEN }}
-          SPOTIFY_PUBLIC_PLAYLISTS_ONLY: ${{ vars.SPOTIFY_PUBLIC_PLAYLISTS_ONLY}}
-      - name: Prettify
-        if: steps.fetch.outcome == 'success'
-        run: npm run format-data
+          SPOTIFY_PUBLIC_PLAYLISTS_ONLY: ${{ vars.SPOTIFY_PUBLIC_PLAYLISTS_ONLY }}
       - name: Commit and push
-        if: steps.fetch.outcome == 'success'
         run: |
-          git add data
-          git stash
-          git switch data || git checkout --orphan data
-          git reset
-          rm -rf data
-          git restore --source="stash@{0}" data
-          git add data
-          git diff --staged --quiet || git commit -m "Updated data from Spotify"
+          git config user.name 'github-actions[bot]'
+          git config user.email 'github-actions[bot]@users.noreply.github.com'
+          # Switch to the data branch without touching the fetched files. It
+          # does not exist yet on the first run.
+          if git ls-remote --exit-code origin refs/heads/data; then
+            git fetch --depth=1 origin data:data
+          fi
+          git symbolic-ref HEAD refs/heads/data
+          git reset --quiet
+          git add --force data
+          git diff --staged --quiet || git commit --quiet -m "Updated data from Spotify"
           git push origin data
