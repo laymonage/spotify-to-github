@@ -146,7 +146,9 @@ export async function saveShows(client: Client) {
 export async function getPlaylists(client: Client) {
   const playlists =
     await client.getAll<SpotifyApi.PlaylistObjectSimplified>("/me/playlists");
-  return playlists.sort(comparePlaylist);
+  // Spotify may repeat the last playlist of a page at the start of the next.
+  const unique = new Map(playlists.map((playlist) => [playlist.id, playlist]));
+  return [...unique.values()].sort(comparePlaylist);
 }
 
 export async function savePlaylists(
