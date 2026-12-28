@@ -1,6 +1,9 @@
 import { mkdir, writeFile } from "node:fs/promises";
 import { dirname } from "node:path";
 
+// Large or frequently changing fields that would only bloat the data's history.
+const OMITTED_FIELDS = new Set(["available_markets", "href", "snapshot_id"]);
+
 export function log(message: string) {
   console.log(`[${new Date().toISOString()}]: ${message}`);
 }
@@ -8,7 +11,12 @@ export function log(message: string) {
 export async function writeJSON(name: string, data: object) {
   const path = `data/${name}.json`;
   await mkdir(dirname(path), { recursive: true });
-  await writeFile(path, `${JSON.stringify(data, null, 2)}\n`);
+  const json = JSON.stringify(
+    data,
+    (key, value) => (OMITTED_FIELDS.has(key) ? undefined : value),
+    2,
+  );
+  await writeFile(path, `${json}\n`);
 }
 
 export function* chunk<T>(arr: T[], n: number) {

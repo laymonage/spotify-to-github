@@ -39,7 +39,9 @@ your account, as Spotify does not let you share the original.
 
 The workflow is run every day to update the data, but you can trigger it
 [manually][manual-workflow] or by pushing a new commit to the repository. The
-data can then be found inside the `data` directory on the `data` branch.
+data can then be found inside the `data` directory on the `data` branch. Some
+noisy fields, such as `available_markets`, are left out to keep the history
+small.
 
 ## Development
 
