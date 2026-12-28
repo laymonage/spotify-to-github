@@ -1,19 +1,17 @@
 {
-  "name": "spotify-saved-tracks",
+  "name": "spotify-to-github",
   "version": "0.0.0",
   "private": true,
-  "description": "Save your Spotify saved tracks to a file",
-  "main": "src/main.ts",
+  "description": "Save your Spotify data into a GitHub repository",
+  "type": "module",
   "scripts": {
-    "start": "ts-node src/main.ts",
-    "format": "prettier --write '**/*.ts'",
-    "format-check": "prettier --check '**/*.ts'",
-    "format-data": "prettier --write data",
-    "lint": "eslint src/**/*.ts"
+    "start": "node --env-file-if-exists=.env src/main.ts",
+    "lint": "biome check && tsc",
+    "lint:fix": "biome check --write"
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/laymonage/spotify-saved-tracks.git"
+    "url": "git+https://github.com/laymonage/spotify-to-github.git"
   },
   "keywords": [
     "spotify",
@@ -21,13 +19,13 @@
   ],
   "author": "laymonage",
   "license": "MIT",
+  "engines": {
+    "node": ">=24"
+  },
   "devDependencies": {
-    "@types/node": "^18.17.0",
-    "@types/spotify-api": "^0.0.22",
-    "@typescript-eslint/parser": "^6.1.0",
-    "eslint": "^8.45.0",
-    "prettier": "^3.0.0",
-    "ts-node": "^10.9.1",
-    "typescript": "^5.1.6"
+    "@biomejs/biome": "2.5.14",
+    "@types/node": "^24.0.0",
+    "@types/spotify-api": "^0.0.26",
+    "typescript": "^6.0.3"
   }
 }

@@ -1,31 +1,38 @@
-import { mkdir, writeFile } from "fs/promises";
+import { mkdir, writeFile } from "node:fs/promises";
+import { dirname } from "node:path";
 
-export function log(message: string): void {
+export function log(message: string) {
   console.log(`[${new Date().toISOString()}]: ${message}`);
 }
 
-export async function writeJSON(name: string, data: Record<string, unknown>) {
-  await mkdir("data/playlists", { recursive: true });
-  await mkdir("data/top/artists", { recursive: true });
-  await mkdir("data/top/tracks", { recursive: true });
-  await mkdir("data/shows", { recursive: true });
-  writeFile(`data/${name}.json`, JSON.stringify(data), {});
+export async function writeJSON(name: string, data: object) {
+  const path = `data/${name}.json`;
+  await mkdir(dirname(path), { recursive: true });
+  await writeFile(path, `${JSON.stringify(data, null, 2)}\n`);
 }
 
-export async function sleep(ms: number) {
-  return new Promise((resolve) => setTimeout(resolve, ms));
-}
-
-export function* chunk<T>(arr: T[], n: number): Generator<T[], void> {
+export function* chunk<T>(arr: T[], n: number) {
   for (let i = 0; i < arr.length; i += n) {
     yield arr.slice(i, i + n);
   }
 }
 
-export function difference<T>(setA: Set<T>, setB: Set<T>) {
-  const _difference = new Set(setA);
-  for (const elem of setB) {
-    _difference.delete(elem);
-  }
-  return _difference;
+/** Returns a function that runs at most `max` of the given tasks at a time. */
+export function createLimiter(max: number) {
+  const waiting: (() => void)[] = [];
+  let active = 0;
+
+  return async <T>(task: () => Promise<T>) => {
+    if (active < max) active++;
+    else await new Promise<void>((resolve) => waiting.push(resolve));
+
+    try {
+      return await task();
+    } finally {
+      // Hand over the slot to the next task, if any.
+      const next = waiting.shift();
+      if (next) next();
+      else active--;
+    }
+  };
 }
