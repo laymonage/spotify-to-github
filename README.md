@@ -43,6 +43,9 @@ data can then be found inside the `data` directory on the `data` branch. Some
 noisy fields, such as `available_markets`, are left out to keep the history
 small.
 
+Saved tracks that can't be played in your country are listed in
+`unavailable.json`, so its history shows when a track disappears or comes back.
+
 ## Development
 
 With [Node.js][node] 24 or later, put the secrets in a `.env` file and run

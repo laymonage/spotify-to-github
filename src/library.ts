@@ -38,6 +38,29 @@ export async function saveTracks(client: Client) {
   return tracks;
 }
 
+/** Saves the saved tracks that can't be played in the given country. */
+export async function saveUnavailable(client: Client, market: string) {
+  // available_markets is not reliable for this, as it's empty for old tracks
+  // that Spotify replaces with a newer copy when played. Requesting a market
+  // applies the replacement, with the original track in linked_from.
+  const saved = await client.getAll<SpotifyApi.SavedTrackObject>("/me/tracks", {
+    market,
+  });
+  const tracks = saved
+    .filter(({ track }) => track.is_playable === false)
+    .sort(compareTrack)
+    .map(({ added_at, track }) => ({
+      id: track.linked_from?.id ?? track.id,
+      name: track.name,
+      artists: track.artists.map(({ name }) => name).join(", "),
+      album: track.album.name,
+      added_at,
+    }));
+
+  await writeJSON("unavailable", { total: tracks.length, market, tracks });
+  log(`Saved ${tracks.length} unavailable tracks (${market}).`);
+}
+
 export async function saveAlbums(client: Client) {
   const albums = await client.getAll<SpotifyApi.SavedAlbumObject>("/me/albums");
   albums.sort(compareAlbum);
@@ -129,11 +152,15 @@ export async function getPlaylists(client: Client) {
 export async function savePlaylists(
   client: Client,
   playlists: SpotifyApi.PlaylistObjectSimplified[],
+  mirror?: SpotifyApi.PlaylistObjectSimplified,
 ) {
   await writeJSON("playlists", { total: playlists.length, playlists });
 
+  // The mirror has the same tracks as the saved tracks, so only list it.
+  const others = playlists.filter((playlist) => playlist !== mirror);
+
   await Promise.all(
-    playlists.map(async ({ id }) => {
+    others.map(async ({ id }) => {
       const {
         items: firstPage,
         tracks: _tracks,

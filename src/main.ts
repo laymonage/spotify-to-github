@@ -10,6 +10,7 @@ import {
   saveShows,
   saveTopItems,
   saveTracks,
+  saveUnavailable,
 } from "./library.ts";
 import { isMirror, syncMirror } from "./mirror.ts";
 
@@ -42,13 +43,17 @@ const [me, playlists, tracks] = await Promise.all([
   saveTopItems(client, "tracks", "long_term"),
 ]);
 
-await savePlaylists(
-  client,
-  publicOnly ? playlists.filter((playlist) => playlist.public) : playlists,
-);
+const mirror = playlists.find((playlist) => isMirror(playlist, me.id));
+await Promise.all([
+  saveUnavailable(client, me.country),
+  savePlaylists(
+    client,
+    publicOnly ? playlists.filter((playlist) => playlist.public) : playlists,
+    mirror,
+  ),
+]);
 
 // Only touch the user's account once everything has been saved.
-const mirror = playlists.find((playlist) => isMirror(playlist, me.id));
 await syncMirror(client, mirror, tracks);
 
 log("Done!");
