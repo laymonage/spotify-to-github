@@ -68,7 +68,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Golden",
-      "popularity": 26,
+      "popularity": 27,
       "preview_url": "https://p.scdn.co/mp3-preview/004d6563a0eeaf5956b2be08de936f6ac5bcd629?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -390,79 +390,6 @@
         "artists": [
           {
             "external_urls": {
-              "spotify": "https://open.spotify.com/artist/4dWtsQvuME6tCWFycaTvO7"
-            },
-            "id": "4dWtsQvuME6tCWFycaTvO7",
-            "name": "The Brook & The Bluff",
-            "type": "artist",
-            "uri": "spotify:artist:4dWtsQvuME6tCWFycaTvO7"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/0qUXv6HkmCb1gZ79WMDrZC"
-        },
-        "id": "0qUXv6HkmCb1gZ79WMDrZC",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273e3412ec25550caa177177852",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02e3412ec25550caa177177852",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851e3412ec25550caa177177852",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Bluebeard",
-        "release_date": "2023-09-15",
-        "release_date_precision": "day",
-        "total_tracks": 12,
-        "type": "album",
-        "uri": "spotify:album:0qUXv6HkmCb1gZ79WMDrZC"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/4dWtsQvuME6tCWFycaTvO7"
-          },
-          "id": "4dWtsQvuME6tCWFycaTvO7",
-          "name": "The Brook & The Bluff",
-          "type": "artist",
-          "uri": "spotify:artist:4dWtsQvuME6tCWFycaTvO7"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 174735,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "QM6P42318030"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/1DlreThaCF1QEE55NuwtLN"
-      },
-      "id": "1DlreThaCF1QEE55NuwtLN",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Normal Things",
-      "popularity": 25,
-      "preview_url": "https://p.scdn.co/mp3-preview/2d03f20ab07b2202d6e5813491061d536151640c?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 1,
-      "type": "track",
-      "uri": "spotify:track:1DlreThaCF1QEE55NuwtLN"
-    },
-    {
-      "album": {
-        "album_type": "album",
-        "artists": [
-          {
-            "external_urls": {
               "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
             },
             "id": "46g5hcuu0pLv0KYtk3m899",
@@ -675,6 +602,79 @@
       "track_number": 1,
       "type": "track",
       "uri": "spotify:track:1iLPPZ5yaW7BsYJ7TxVZZ4"
+    },
+    {
+      "album": {
+        "album_type": "album",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/4dWtsQvuME6tCWFycaTvO7"
+            },
+            "id": "4dWtsQvuME6tCWFycaTvO7",
+            "name": "The Brook & The Bluff",
+            "type": "artist",
+            "uri": "spotify:artist:4dWtsQvuME6tCWFycaTvO7"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/0qUXv6HkmCb1gZ79WMDrZC"
+        },
+        "id": "0qUXv6HkmCb1gZ79WMDrZC",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273e3412ec25550caa177177852",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02e3412ec25550caa177177852",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851e3412ec25550caa177177852",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Bluebeard",
+        "release_date": "2023-09-15",
+        "release_date_precision": "day",
+        "total_tracks": 12,
+        "type": "album",
+        "uri": "spotify:album:0qUXv6HkmCb1gZ79WMDrZC"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4dWtsQvuME6tCWFycaTvO7"
+          },
+          "id": "4dWtsQvuME6tCWFycaTvO7",
+          "name": "The Brook & The Bluff",
+          "type": "artist",
+          "uri": "spotify:artist:4dWtsQvuME6tCWFycaTvO7"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 174735,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "QM6P42318030"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/1DlreThaCF1QEE55NuwtLN"
+      },
+      "id": "1DlreThaCF1QEE55NuwtLN",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Normal Things",
+      "popularity": 25,
+      "preview_url": "https://p.scdn.co/mp3-preview/2d03f20ab07b2202d6e5813491061d536151640c?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 1,
+      "type": "track",
+      "uri": "spotify:track:1DlreThaCF1QEE55NuwtLN"
     },
     {
       "album": {
@@ -967,6 +967,79 @@
       "track_number": 1,
       "type": "track",
       "uri": "spotify:track:4xDkoGMmvhzH0LG7qh76AT"
+    },
+    {
+      "album": {
+        "album_type": "album",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+            },
+            "id": "46g5hcuu0pLv0KYtk3m899",
+            "name": "Josh Gilligan",
+            "type": "artist",
+            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/4Y6IUD6lX1l24Zl3cAIsP4"
+        },
+        "id": "4Y6IUD6lX1l24Zl3cAIsP4",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273e99058238176c77c28af1581",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02e99058238176c77c28af1581",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851e99058238176c77c28af1581",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Party of One",
+        "release_date": "2025-01-24",
+        "release_date_precision": "day",
+        "total_tracks": 8,
+        "type": "album",
+        "uri": "spotify:album:4Y6IUD6lX1l24Zl3cAIsP4"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+          },
+          "id": "46g5hcuu0pLv0KYtk3m899",
+          "name": "Josh Gilligan",
+          "type": "artist",
+          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 177079,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "QT2VB2443634"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/0fWYUYUUponY1UyHY3y9jC"
+      },
+      "id": "0fWYUYUUponY1UyHY3y9jC",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Turn the Lights Back On",
+      "popularity": 6,
+      "preview_url": "https://p.scdn.co/mp3-preview/e33ab350d89e7f78116878cb3a42eb56d677c4ca?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 5,
+      "type": "track",
+      "uri": "spotify:track:0fWYUYUUponY1UyHY3y9jC"
     },
     {
       "album": {
@@ -1315,79 +1388,6 @@
         }
       ],
       "disc_number": 1,
-      "duration_ms": 177079,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "QT2VB2443634"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/0fWYUYUUponY1UyHY3y9jC"
-      },
-      "id": "0fWYUYUUponY1UyHY3y9jC",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Turn the Lights Back On",
-      "popularity": 6,
-      "preview_url": "https://p.scdn.co/mp3-preview/e33ab350d89e7f78116878cb3a42eb56d677c4ca?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 5,
-      "type": "track",
-      "uri": "spotify:track:0fWYUYUUponY1UyHY3y9jC"
-    },
-    {
-      "album": {
-        "album_type": "album",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-            },
-            "id": "46g5hcuu0pLv0KYtk3m899",
-            "name": "Josh Gilligan",
-            "type": "artist",
-            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/4Y6IUD6lX1l24Zl3cAIsP4"
-        },
-        "id": "4Y6IUD6lX1l24Zl3cAIsP4",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273e99058238176c77c28af1581",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02e99058238176c77c28af1581",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851e99058238176c77c28af1581",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Party of One",
-        "release_date": "2025-01-24",
-        "release_date_precision": "day",
-        "total_tracks": 8,
-        "type": "album",
-        "uri": "spotify:album:4Y6IUD6lX1l24Zl3cAIsP4"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-          },
-          "id": "46g5hcuu0pLv0KYtk3m899",
-          "name": "Josh Gilligan",
-          "type": "artist",
-          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-        }
-      ],
-      "disc_number": 1,
       "duration_ms": 87100,
       "explicit": false,
       "external_ids": {
@@ -1405,161 +1405,6 @@
       "track_number": 8,
       "type": "track",
       "uri": "spotify:track:5BnHmUMF8BTQ6qWwFkUR35"
-    },
-    {
-      "album": {
-        "album_type": "single",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/0Mfgu7MOEz6iAaSnQWerjJ"
-            },
-            "id": "0Mfgu7MOEz6iAaSnQWerjJ",
-            "name": "Oh Papa",
-            "type": "artist",
-            "uri": "spotify:artist:0Mfgu7MOEz6iAaSnQWerjJ"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/4TV1VtO6AaXrynW0neUuaA"
-        },
-        "id": "4TV1VtO6AaXrynW0neUuaA",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273117ea6330c92438c117b7f8f",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02117ea6330c92438c117b7f8f",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851117ea6330c92438c117b7f8f",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Magnetic",
-        "release_date": "2019-12-06",
-        "release_date_precision": "day",
-        "total_tracks": 1,
-        "type": "album",
-        "uri": "spotify:album:4TV1VtO6AaXrynW0neUuaA"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/0Mfgu7MOEz6iAaSnQWerjJ"
-          },
-          "id": "0Mfgu7MOEz6iAaSnQWerjJ",
-          "name": "Oh Papa",
-          "type": "artist",
-          "uri": "spotify:artist:0Mfgu7MOEz6iAaSnQWerjJ"
-        },
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/0VQYpN6lXAZl7Xw5nrwR3L"
-          },
-          "id": "0VQYpN6lXAZl7Xw5nrwR3L",
-          "name": "Before Breakfast",
-          "type": "artist",
-          "uri": "spotify:artist:0VQYpN6lXAZl7Xw5nrwR3L"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 220266,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "GBMJG1923427"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/1DRh0G7nP3skAeIvqkcS5U"
-      },
-      "id": "1DRh0G7nP3skAeIvqkcS5U",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Magnetic",
-      "popularity": 21,
-      "preview_url": "https://p.scdn.co/mp3-preview/7bb66bb4d80cb35b765c601dffe1415f7d21a19b?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 1,
-      "type": "track",
-      "uri": "spotify:track:1DRh0G7nP3skAeIvqkcS5U"
-    },
-    {
-      "album": {
-        "album_type": "album",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
-            },
-            "id": "4hSeosKw3pr72gC10igZow",
-            "name": "Szymon",
-            "type": "artist",
-            "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/19MLZbbeT0Dp3zx4CynAyu"
-        },
-        "id": "19MLZbbeT0Dp3zx4CynAyu",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273184c8b5bb03886e6a66f3b17",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02184c8b5bb03886e6a66f3b17",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851184c8b5bb03886e6a66f3b17",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Tigersapp",
-        "release_date": "2015-08-21",
-        "release_date_precision": "day",
-        "total_tracks": 12,
-        "type": "album",
-        "uri": "spotify:album:19MLZbbeT0Dp3zx4CynAyu"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
-          },
-          "id": "4hSeosKw3pr72gC10igZow",
-          "name": "Szymon",
-          "type": "artist",
-          "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 129738,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "AUMXD1400012"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/0FWZ3cZniM4wRvJX5rUIJY"
-      },
-      "id": "0FWZ3cZniM4wRvJX5rUIJY",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Polen",
-      "popularity": 21,
-      "preview_url": "https://p.scdn.co/mp3-preview/91d20bfa2db64af576326ff3e4ddf9d93685e8dc?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 12,
-      "type": "track",
-      "uri": "spotify:track:0FWZ3cZniM4wRvJX5rUIJY"
     },
     {
       "album": {
@@ -1701,7 +1546,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Last Time",
-      "popularity": 6,
+      "popularity": 7,
       "preview_url": "https://p.scdn.co/mp3-preview/97857fdaaebe96b419ed12e802af1314a98a73f7?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -1791,6 +1636,88 @@
     },
     {
       "album": {
+        "album_type": "single",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/0Mfgu7MOEz6iAaSnQWerjJ"
+            },
+            "id": "0Mfgu7MOEz6iAaSnQWerjJ",
+            "name": "Oh Papa",
+            "type": "artist",
+            "uri": "spotify:artist:0Mfgu7MOEz6iAaSnQWerjJ"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/4TV1VtO6AaXrynW0neUuaA"
+        },
+        "id": "4TV1VtO6AaXrynW0neUuaA",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273117ea6330c92438c117b7f8f",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02117ea6330c92438c117b7f8f",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851117ea6330c92438c117b7f8f",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Magnetic",
+        "release_date": "2019-12-06",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "type": "album",
+        "uri": "spotify:album:4TV1VtO6AaXrynW0neUuaA"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0Mfgu7MOEz6iAaSnQWerjJ"
+          },
+          "id": "0Mfgu7MOEz6iAaSnQWerjJ",
+          "name": "Oh Papa",
+          "type": "artist",
+          "uri": "spotify:artist:0Mfgu7MOEz6iAaSnQWerjJ"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0VQYpN6lXAZl7Xw5nrwR3L"
+          },
+          "id": "0VQYpN6lXAZl7Xw5nrwR3L",
+          "name": "Before Breakfast",
+          "type": "artist",
+          "uri": "spotify:artist:0VQYpN6lXAZl7Xw5nrwR3L"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 220266,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "GBMJG1923427"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/1DRh0G7nP3skAeIvqkcS5U"
+      },
+      "id": "1DRh0G7nP3skAeIvqkcS5U",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Magnetic",
+      "popularity": 22,
+      "preview_url": "https://p.scdn.co/mp3-preview/7bb66bb4d80cb35b765c601dffe1415f7d21a19b?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 1,
+      "type": "track",
+      "uri": "spotify:track:1DRh0G7nP3skAeIvqkcS5U"
+    },
+    {
+      "album": {
         "album_type": "album",
         "artists": [
           {
@@ -1856,11 +1783,84 @@
       "is_local": false,
       "is_playable": true,
       "name": "500 Questions",
-      "popularity": 3,
+      "popularity": 4,
       "preview_url": "https://p.scdn.co/mp3-preview/0dc0404a17466e13df28dadd5f8b814e89ba0891?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 6,
       "type": "track",
       "uri": "spotify:track:5isetEO4gvCEVMEtldKlVd"
+    },
+    {
+      "album": {
+        "album_type": "album",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
+            },
+            "id": "4hSeosKw3pr72gC10igZow",
+            "name": "Szymon",
+            "type": "artist",
+            "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/19MLZbbeT0Dp3zx4CynAyu"
+        },
+        "id": "19MLZbbeT0Dp3zx4CynAyu",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273184c8b5bb03886e6a66f3b17",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02184c8b5bb03886e6a66f3b17",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851184c8b5bb03886e6a66f3b17",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Tigersapp",
+        "release_date": "2015-08-21",
+        "release_date_precision": "day",
+        "total_tracks": 12,
+        "type": "album",
+        "uri": "spotify:album:19MLZbbeT0Dp3zx4CynAyu"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
+          },
+          "id": "4hSeosKw3pr72gC10igZow",
+          "name": "Szymon",
+          "type": "artist",
+          "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 129738,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "AUMXD1400012"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/0FWZ3cZniM4wRvJX5rUIJY"
+      },
+      "id": "0FWZ3cZniM4wRvJX5rUIJY",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Polen",
+      "popularity": 21,
+      "preview_url": "https://p.scdn.co/mp3-preview/91d20bfa2db64af576326ff3e4ddf9d93685e8dc?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 12,
+      "type": "track",
+      "uri": "spotify:track:0FWZ3cZniM4wRvJX5rUIJY"
     },
     {
       "album": {
@@ -2011,84 +2011,11 @@
       "is_local": false,
       "is_playable": true,
       "name": "So Clear",
-      "popularity": 10,
+      "popularity": 11,
       "preview_url": "https://p.scdn.co/mp3-preview/c7a61e999067b39d53ef2f34e6302b4f409ee9b5?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 5,
       "type": "track",
       "uri": "spotify:track:0kB4VZXmw5eNpz1gE6R5BB"
-    },
-    {
-      "album": {
-        "album_type": "album",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
-            },
-            "id": "4hSeosKw3pr72gC10igZow",
-            "name": "Szymon",
-            "type": "artist",
-            "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/19MLZbbeT0Dp3zx4CynAyu"
-        },
-        "id": "19MLZbbeT0Dp3zx4CynAyu",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273184c8b5bb03886e6a66f3b17",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02184c8b5bb03886e6a66f3b17",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851184c8b5bb03886e6a66f3b17",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Tigersapp",
-        "release_date": "2015-08-21",
-        "release_date_precision": "day",
-        "total_tracks": 12,
-        "type": "album",
-        "uri": "spotify:album:19MLZbbeT0Dp3zx4CynAyu"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
-          },
-          "id": "4hSeosKw3pr72gC10igZow",
-          "name": "Szymon",
-          "type": "artist",
-          "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 196831,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "AUMXD1400003"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/1EJHtRvf152D4yxBW4uwJW"
-      },
-      "id": "1EJHtRvf152D4yxBW4uwJW",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Medusa",
-      "popularity": 19,
-      "preview_url": "https://p.scdn.co/mp3-preview/839bc064f95edf17c596b31e8d47149a7a335c7f?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 3,
-      "type": "track",
-      "uri": "spotify:track:1EJHtRvf152D4yxBW4uwJW"
     },
     {
       "album": {
@@ -2162,6 +2089,79 @@
       "track_number": 1,
       "type": "track",
       "uri": "spotify:track:7fsbG4ZkYpDbysIToLml2r"
+    },
+    {
+      "album": {
+        "album_type": "album",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
+            },
+            "id": "4hSeosKw3pr72gC10igZow",
+            "name": "Szymon",
+            "type": "artist",
+            "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/19MLZbbeT0Dp3zx4CynAyu"
+        },
+        "id": "19MLZbbeT0Dp3zx4CynAyu",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273184c8b5bb03886e6a66f3b17",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02184c8b5bb03886e6a66f3b17",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851184c8b5bb03886e6a66f3b17",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Tigersapp",
+        "release_date": "2015-08-21",
+        "release_date_precision": "day",
+        "total_tracks": 12,
+        "type": "album",
+        "uri": "spotify:album:19MLZbbeT0Dp3zx4CynAyu"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/4hSeosKw3pr72gC10igZow"
+          },
+          "id": "4hSeosKw3pr72gC10igZow",
+          "name": "Szymon",
+          "type": "artist",
+          "uri": "spotify:artist:4hSeosKw3pr72gC10igZow"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 196831,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "AUMXD1400003"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/1EJHtRvf152D4yxBW4uwJW"
+      },
+      "id": "1EJHtRvf152D4yxBW4uwJW",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Medusa",
+      "popularity": 20,
+      "preview_url": "https://p.scdn.co/mp3-preview/839bc064f95edf17c596b31e8d47149a7a335c7f?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 3,
+      "type": "track",
+      "uri": "spotify:track:1EJHtRvf152D4yxBW4uwJW"
     },
     {
       "album": {
@@ -2303,7 +2303,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Locks",
-      "popularity": 16,
+      "popularity": 17,
       "preview_url": "https://p.scdn.co/mp3-preview/dc25c3db9bad6a227629e7f895c2e1df0921e728?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 2,
       "type": "track",
@@ -2460,6 +2460,88 @@
     },
     {
       "album": {
+        "album_type": "single",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+            },
+            "id": "46g5hcuu0pLv0KYtk3m899",
+            "name": "Josh Gilligan",
+            "type": "artist",
+            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6kzK34uMkRgjPrUEyIIncQ"
+        },
+        "id": "6kzK34uMkRgjPrUEyIIncQ",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273283c43577a3bb14872574088",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02283c43577a3bb14872574088",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851283c43577a3bb14872574088",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Josh Gilligan According to the Donelson Broncos",
+        "release_date": "2021-11-12",
+        "release_date_precision": "day",
+        "total_tracks": 3,
+        "type": "album",
+        "uri": "spotify:album:6kzK34uMkRgjPrUEyIIncQ"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+          },
+          "id": "46g5hcuu0pLv0KYtk3m899",
+          "name": "Josh Gilligan",
+          "type": "artist",
+          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0UvODls047qHWuPZj5Iv9j"
+          },
+          "id": "0UvODls047qHWuPZj5Iv9j",
+          "name": "The Donelson Broncos",
+          "type": "artist",
+          "uri": "spotify:artist:0UvODls047qHWuPZj5Iv9j"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 170340,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "TCAFU2165747"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/6YM0CQHSdWqCYtlBiURtLV"
+      },
+      "id": "6YM0CQHSdWqCYtlBiURtLV",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Control (Donny)",
+      "popularity": 0,
+      "preview_url": "https://p.scdn.co/mp3-preview/1e9e325288f6275a2b5bc1b76330a54488de8253?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 1,
+      "type": "track",
+      "uri": "spotify:track:6YM0CQHSdWqCYtlBiURtLV"
+    },
+    {
+      "album": {
         "album_type": "album",
         "artists": [
           {
@@ -2598,7 +2680,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Roma",
-      "popularity": 21,
+      "popularity": 22,
       "preview_url": "https://p.scdn.co/mp3-preview/b4f4b23840c5163a1838ede663998b1be5bac298?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 4,
       "type": "track",
@@ -2676,6 +2758,88 @@
       "track_number": 5,
       "type": "track",
       "uri": "spotify:track:3krQ42KIF5GT2EzslWRsOW"
+    },
+    {
+      "album": {
+        "album_type": "single",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+            },
+            "id": "46g5hcuu0pLv0KYtk3m899",
+            "name": "Josh Gilligan",
+            "type": "artist",
+            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/6kzK34uMkRgjPrUEyIIncQ"
+        },
+        "id": "6kzK34uMkRgjPrUEyIIncQ",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b273283c43577a3bb14872574088",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e02283c43577a3bb14872574088",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d00004851283c43577a3bb14872574088",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Josh Gilligan According to the Donelson Broncos",
+        "release_date": "2021-11-12",
+        "release_date_precision": "day",
+        "total_tracks": 3,
+        "type": "album",
+        "uri": "spotify:album:6kzK34uMkRgjPrUEyIIncQ"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+          },
+          "id": "46g5hcuu0pLv0KYtk3m899",
+          "name": "Josh Gilligan",
+          "type": "artist",
+          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+        },
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/0UvODls047qHWuPZj5Iv9j"
+          },
+          "id": "0UvODls047qHWuPZj5Iv9j",
+          "name": "The Donelson Broncos",
+          "type": "artist",
+          "uri": "spotify:artist:0UvODls047qHWuPZj5Iv9j"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 311658,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "TCAFU2165732"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/53Ekbdrctr1ItuWZbkuopS"
+      },
+      "id": "53Ekbdrctr1ItuWZbkuopS",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Slowly (Donny)",
+      "popularity": 1,
+      "preview_url": "https://p.scdn.co/mp3-preview/90ee49c25436d63024b51f8fc2e7c396bc747dc0?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 3,
+      "type": "track",
+      "uri": "spotify:track:53Ekbdrctr1ItuWZbkuopS"
     },
     {
       "album": {
@@ -2817,93 +2981,11 @@
       "is_local": false,
       "is_playable": true,
       "name": "Trojan Stalks",
-      "popularity": 9,
+      "popularity": 10,
       "preview_url": "https://p.scdn.co/mp3-preview/d8a9478caae85019ff3491b052c58bc7d71ea1fc?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 10,
       "type": "track",
       "uri": "spotify:track:5f7sGM1Wlv7zLbLH5grhu4"
-    },
-    {
-      "album": {
-        "album_type": "single",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-            },
-            "id": "46g5hcuu0pLv0KYtk3m899",
-            "name": "Josh Gilligan",
-            "type": "artist",
-            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/6kzK34uMkRgjPrUEyIIncQ"
-        },
-        "id": "6kzK34uMkRgjPrUEyIIncQ",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273283c43577a3bb14872574088",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02283c43577a3bb14872574088",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851283c43577a3bb14872574088",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Josh Gilligan According to the Donelson Broncos",
-        "release_date": "2021-11-12",
-        "release_date_precision": "day",
-        "total_tracks": 3,
-        "type": "album",
-        "uri": "spotify:album:6kzK34uMkRgjPrUEyIIncQ"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-          },
-          "id": "46g5hcuu0pLv0KYtk3m899",
-          "name": "Josh Gilligan",
-          "type": "artist",
-          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-        },
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/0UvODls047qHWuPZj5Iv9j"
-          },
-          "id": "0UvODls047qHWuPZj5Iv9j",
-          "name": "The Donelson Broncos",
-          "type": "artist",
-          "uri": "spotify:artist:0UvODls047qHWuPZj5Iv9j"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 170340,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "TCAFU2165747"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/6YM0CQHSdWqCYtlBiURtLV"
-      },
-      "id": "6YM0CQHSdWqCYtlBiURtLV",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Control (Donny)",
-      "popularity": 0,
-      "preview_url": "https://p.scdn.co/mp3-preview/1e9e325288f6275a2b5bc1b76330a54488de8253?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 1,
-      "type": "track",
-      "uri": "spotify:track:6YM0CQHSdWqCYtlBiURtLV"
     },
     {
       "album": {
@@ -3045,11 +3127,84 @@
       "is_local": false,
       "is_playable": true,
       "name": "Floods",
-      "popularity": 20,
+      "popularity": 21,
       "preview_url": "https://p.scdn.co/mp3-preview/6c085821c879bf1a407687fe172e085f2d43393f?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 11,
       "type": "track",
       "uri": "spotify:track:7j6KSDFyIlKafcejsUAlGO"
+    },
+    {
+      "album": {
+        "album_type": "single",
+        "artists": [
+          {
+            "external_urls": {
+              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+            },
+            "id": "46g5hcuu0pLv0KYtk3m899",
+            "name": "Josh Gilligan",
+            "type": "artist",
+            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+          }
+        ],
+        "external_urls": {
+          "spotify": "https://open.spotify.com/album/7MMCqgxXaZkGvmSYSl4hp7"
+        },
+        "id": "7MMCqgxXaZkGvmSYSl4hp7",
+        "images": [
+          {
+            "height": 640,
+            "url": "https://i.scdn.co/image/ab67616d0000b2735bf1e4625c2612e75ec56d38",
+            "width": 640
+          },
+          {
+            "height": 300,
+            "url": "https://i.scdn.co/image/ab67616d00001e025bf1e4625c2612e75ec56d38",
+            "width": 300
+          },
+          {
+            "height": 64,
+            "url": "https://i.scdn.co/image/ab67616d000048515bf1e4625c2612e75ec56d38",
+            "width": 64
+          }
+        ],
+        "is_playable": true,
+        "name": "Slowly",
+        "release_date": "2019-11-15",
+        "release_date_precision": "day",
+        "total_tracks": 1,
+        "type": "album",
+        "uri": "spotify:album:7MMCqgxXaZkGvmSYSl4hp7"
+      },
+      "artists": [
+        {
+          "external_urls": {
+            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
+          },
+          "id": "46g5hcuu0pLv0KYtk3m899",
+          "name": "Josh Gilligan",
+          "type": "artist",
+          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
+        }
+      ],
+      "disc_number": 1,
+      "duration_ms": 217983,
+      "explicit": false,
+      "external_ids": {
+        "isrc": "TCAEM1938963"
+      },
+      "external_urls": {
+        "spotify": "https://open.spotify.com/track/0T4SSmBlTtKAvcqZo8LT6i"
+      },
+      "id": "0T4SSmBlTtKAvcqZo8LT6i",
+      "is_local": false,
+      "is_playable": true,
+      "name": "Slowly",
+      "popularity": 45,
+      "preview_url": "https://p.scdn.co/mp3-preview/a6086482ebded2dc0b043ad4246441d9bd80efc8?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 1,
+      "type": "track",
+      "uri": "spotify:track:0T4SSmBlTtKAvcqZo8LT6i"
     },
     {
       "album": {
@@ -3264,96 +3419,23 @@
         }
       ],
       "disc_number": 1,
-      "duration_ms": 311658,
+      "duration_ms": 240865,
       "explicit": false,
       "external_ids": {
-        "isrc": "TCAFU2165732"
+        "isrc": "TCAFU2165742"
       },
       "external_urls": {
-        "spotify": "https://open.spotify.com/track/53Ekbdrctr1ItuWZbkuopS"
+        "spotify": "https://open.spotify.com/track/2AqAJ6eyEoPVueUT69dDhC"
       },
-      "id": "53Ekbdrctr1ItuWZbkuopS",
+      "id": "2AqAJ6eyEoPVueUT69dDhC",
       "is_local": false,
       "is_playable": true,
-      "name": "Slowly (Donny)",
-      "popularity": 1,
-      "preview_url": "https://p.scdn.co/mp3-preview/90ee49c25436d63024b51f8fc2e7c396bc747dc0?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 3,
+      "name": "Absent Mind (Donny)",
+      "popularity": 4,
+      "preview_url": "https://p.scdn.co/mp3-preview/58738b016f49e6e8eb54e54fdcc7033f4ac87c5e?cid=c73100e39ab6406dae4c4479ff75d174",
+      "track_number": 2,
       "type": "track",
-      "uri": "spotify:track:53Ekbdrctr1ItuWZbkuopS"
-    },
-    {
-      "album": {
-        "album_type": "single",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-            },
-            "id": "46g5hcuu0pLv0KYtk3m899",
-            "name": "Josh Gilligan",
-            "type": "artist",
-            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-          }
-        ],
-        "external_urls": {
-          "spotify": "https://open.spotify.com/album/7MMCqgxXaZkGvmSYSl4hp7"
-        },
-        "id": "7MMCqgxXaZkGvmSYSl4hp7",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b2735bf1e4625c2612e75ec56d38",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e025bf1e4625c2612e75ec56d38",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d000048515bf1e4625c2612e75ec56d38",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Slowly",
-        "release_date": "2019-11-15",
-        "release_date_precision": "day",
-        "total_tracks": 1,
-        "type": "album",
-        "uri": "spotify:album:7MMCqgxXaZkGvmSYSl4hp7"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-          },
-          "id": "46g5hcuu0pLv0KYtk3m899",
-          "name": "Josh Gilligan",
-          "type": "artist",
-          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 217983,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "TCAEM1938963"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/0T4SSmBlTtKAvcqZo8LT6i"
-      },
-      "id": "0T4SSmBlTtKAvcqZo8LT6i",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Slowly",
-      "popularity": 45,
-      "preview_url": "https://p.scdn.co/mp3-preview/a6086482ebded2dc0b043ad4246441d9bd80efc8?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 1,
-      "type": "track",
-      "uri": "spotify:track:0T4SSmBlTtKAvcqZo8LT6i"
+      "uri": "spotify:track:2AqAJ6eyEoPVueUT69dDhC"
     },
     {
       "album": {
@@ -3443,88 +3525,6 @@
           }
         ],
         "external_urls": {
-          "spotify": "https://open.spotify.com/album/6kzK34uMkRgjPrUEyIIncQ"
-        },
-        "id": "6kzK34uMkRgjPrUEyIIncQ",
-        "images": [
-          {
-            "height": 640,
-            "url": "https://i.scdn.co/image/ab67616d0000b273283c43577a3bb14872574088",
-            "width": 640
-          },
-          {
-            "height": 300,
-            "url": "https://i.scdn.co/image/ab67616d00001e02283c43577a3bb14872574088",
-            "width": 300
-          },
-          {
-            "height": 64,
-            "url": "https://i.scdn.co/image/ab67616d00004851283c43577a3bb14872574088",
-            "width": 64
-          }
-        ],
-        "is_playable": true,
-        "name": "Josh Gilligan According to the Donelson Broncos",
-        "release_date": "2021-11-12",
-        "release_date_precision": "day",
-        "total_tracks": 3,
-        "type": "album",
-        "uri": "spotify:album:6kzK34uMkRgjPrUEyIIncQ"
-      },
-      "artists": [
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-          },
-          "id": "46g5hcuu0pLv0KYtk3m899",
-          "name": "Josh Gilligan",
-          "type": "artist",
-          "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-        },
-        {
-          "external_urls": {
-            "spotify": "https://open.spotify.com/artist/0UvODls047qHWuPZj5Iv9j"
-          },
-          "id": "0UvODls047qHWuPZj5Iv9j",
-          "name": "The Donelson Broncos",
-          "type": "artist",
-          "uri": "spotify:artist:0UvODls047qHWuPZj5Iv9j"
-        }
-      ],
-      "disc_number": 1,
-      "duration_ms": 240865,
-      "explicit": false,
-      "external_ids": {
-        "isrc": "TCAFU2165742"
-      },
-      "external_urls": {
-        "spotify": "https://open.spotify.com/track/2AqAJ6eyEoPVueUT69dDhC"
-      },
-      "id": "2AqAJ6eyEoPVueUT69dDhC",
-      "is_local": false,
-      "is_playable": true,
-      "name": "Absent Mind (Donny)",
-      "popularity": 4,
-      "preview_url": "https://p.scdn.co/mp3-preview/58738b016f49e6e8eb54e54fdcc7033f4ac87c5e?cid=c73100e39ab6406dae4c4479ff75d174",
-      "track_number": 2,
-      "type": "track",
-      "uri": "spotify:track:2AqAJ6eyEoPVueUT69dDhC"
-    },
-    {
-      "album": {
-        "album_type": "single",
-        "artists": [
-          {
-            "external_urls": {
-              "spotify": "https://open.spotify.com/artist/46g5hcuu0pLv0KYtk3m899"
-            },
-            "id": "46g5hcuu0pLv0KYtk3m899",
-            "name": "Josh Gilligan",
-            "type": "artist",
-            "uri": "spotify:artist:46g5hcuu0pLv0KYtk3m899"
-          }
-        ],
-        "external_urls": {
           "spotify": "https://open.spotify.com/album/0R8GOeH8b8A5hOYmgDr3Ai"
         },
         "id": "0R8GOeH8b8A5hOYmgDr3Ai",
@@ -3577,7 +3577,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Control",
-      "popularity": 19,
+      "popularity": 20,
       "preview_url": "https://p.scdn.co/mp3-preview/7164bd9f232d290f5b99e64c6764ca36ac647ccb?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -3650,7 +3650,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Bad Bad News",
-      "popularity": 15,
+      "popularity": 16,
       "preview_url": "https://p.scdn.co/mp3-preview/66c87466bd45a3079a147a1e96a8a3147b03add9?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -3723,7 +3723,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Don't Know What's Normal",
-      "popularity": 40,
+      "popularity": 41,
       "preview_url": "https://p.scdn.co/mp3-preview/eeafa26c231247af2d7559338e87f0a98d0c742b?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -4182,7 +4182,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Goo",
-      "popularity": 11,
+      "popularity": 12,
       "preview_url": "https://p.scdn.co/mp3-preview/a651a4ad7b90a5f1a479776772ab9cec3c7cb4ef?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 8,
       "type": "track",
@@ -4346,7 +4346,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Wind of Tomorrow",
-      "popularity": 45,
+      "popularity": 46,
       "preview_url": "https://p.scdn.co/mp3-preview/6f52ad336fae7cf4bdb157be841f157ee75e2430?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -4732,7 +4732,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "1, 2, 3",
-      "popularity": 25,
+      "popularity": 26,
       "preview_url": "https://p.scdn.co/mp3-preview/2d50b7863759bb69b344c7474a5aa335dbdec9eb?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 2,
       "type": "track",
@@ -4951,7 +4951,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "My Foggy Lens",
-      "popularity": 23,
+      "popularity": 24,
       "preview_url": "https://p.scdn.co/mp3-preview/3208f5306624793c6c9fe1e78a09591171adff07?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 9,
       "type": "track",
@@ -5115,7 +5115,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Love You've Shown",
-      "popularity": 19,
+      "popularity": 20,
       "preview_url": "https://p.scdn.co/mp3-preview/5268b96f95adf0e1ef1a26ae6136e65b792c1358?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 7,
       "type": "track",
@@ -5270,7 +5270,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Triangle People",
-      "popularity": 13,
+      "popularity": 14,
       "preview_url": "https://p.scdn.co/mp3-preview/11bfdd6a72cc4f56f4bb6cf37264f34cbb4d2b9f?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 7,
       "type": "track",
@@ -5808,7 +5808,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Honey Moon",
-      "popularity": 32,
+      "popularity": 33,
       "preview_url": "https://p.scdn.co/mp3-preview/e270560fcd41b661930aedb9232dba5bf95543ac?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -7051,7 +7051,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Werewolf",
-      "popularity": 28,
+      "popularity": 29,
       "preview_url": "https://p.scdn.co/mp3-preview/3aac00f3ff21abc0b7c9fcac179d3f97d45f9093?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 1,
       "type": "track",
@@ -7124,7 +7124,7 @@
       "is_local": false,
       "is_playable": false,
       "name": "ASTRO AGE STEEL ORCH.PLAYS \"LOOK FOR A STAR\"",
-      "popularity": 8,
+      "popularity": 7,
       "preview_url": null,
       "restrictions": {
         "reason": "market"
@@ -7498,7 +7498,7 @@
       "is_local": false,
       "is_playable": true,
       "name": "Baby Blue",
-      "popularity": 32,
+      "popularity": 33,
       "preview_url": "https://p.scdn.co/mp3-preview/c743ae9513f36d2cf791d7cf54a9669eedd4d610?cid=c73100e39ab6406dae4c4479ff75d174",
       "track_number": 5,
       "type": "track",
